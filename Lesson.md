@@ -4,7 +4,7 @@
 - [乱数](http://taka-say.hateblo.jp/entry/2014/02/28/044844)
 
 ## ニュース
-- 1週間ゲームジャム
+- [1週間ゲームジャム](https://unityroom.com/unity1weeks)開催期間06/04(Mon) 00:00 〜 06/10(Sun) 20:00
 
 
 
