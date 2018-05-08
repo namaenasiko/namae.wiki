@@ -1,8 +1,7 @@
 # 5月9日
 ## 活動報告
 - ボードゲーム助言をもらいつつ作ってみたhttps://unityroom.com/games/12321234
-- 乱数http://taka-say.hateblo.jp/entry/2014/02/28/044844
-[姫路IT系勉強会](http://histudy.doorkeeper.jp/)
+- [乱数](http://taka-say.hateblo.jp/entry/2014/02/28/044844)
 
 ## ニュース
 -1週間ゲームジャム
