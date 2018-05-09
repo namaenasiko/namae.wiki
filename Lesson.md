@@ -1,6 +1,6 @@
 # 5月9日
 ## 活動報告
-- [ボードゲーム助言をもらいつつ作ってみた](https://unityroom.com/games/12321234)
+- ボードゲーム助言をもらいつつ作ってみた[unityroom](https://unityroom.com/games/12321234)
 - [乱数](http://taka-say.hateblo.jp/entry/2014/02/28/044844)
 - [Scene移動](http://freesworder.net/unity-scene-change/)
 - Unityの本を読みだしてみた[Unity5の教科書　2D＆3Dスマートフォンゲーム入門講座](http://nn-hokuson.hatenablog.com/entry/2016/07/13/194538)
