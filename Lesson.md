@@ -1,6 +1,6 @@
 # 5月16日
 ## 活動報告
-- 
+- [akatyan](http://illustrain.com/?p=26561)
 ## ニュース
 - 
 
