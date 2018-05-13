@@ -1,6 +1,9 @@
 # 5月16日
 ## 活動報告
-- [akatyan](http://illustrain.com/?p=26561)
+- [ます](http://sozaizchi.com/sozai/icon/botan/02.html)
+- [はいけい](http://free-illustrations.gatag.net/2014/01/12/190000.html)
+- おじいちゃんとあかちゃん[いらすとや](https://www.irasutoya.com/)
+- []()
 ## ニュース
 - 
 
