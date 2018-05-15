@@ -1,14 +1,20 @@
 # 5月16日
 ## 活動報告
+- 今回は簡易的なすごろくゲームを作ってみることにした
+- WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 - [ます](http://sozaizchi.com/sozai/icon/botan/02.html)
 - [はいけい](http://free-illustrations.gatag.net/2014/01/12/190000.html)
 - おじいちゃんとあかちゃん[いらすとや](https://www.irasutoya.com/)
 - []()
 ## ニュース
 - 
+## 素材
+- [魔王魂](https://maoudamashii.jokersounds.com/)
+- [いらすとや](https://www.irasutoya.com/)
+- [甘茶工房](http://amachamusic.chagasi.com/)
 
 ## 次回へ
--
+-今作ってるゲームを引き続きできれば完成まで
 ------
 # 5月9日
 ## 活動報告
