@@ -4,7 +4,8 @@
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 ## ニュース
 - 人気バトルロワイアル[PUBG MOBILE](https://www.gamespark.jp/article/2018/05/16/80794.html)が５月１６日に日本配信開始。荒野行動疲れさまでした
-- 荒野行動はどれぐらいすごいのか[2017年スマホアプリ売上ランキング](http://www.appps.jp/281544/)3月売上39億円
+- 荒野行動はどれぐらいすごいのか[2017年スマホアプリ売上ランキング](http://www.appps.jp/281544/)
+- 2018年３月スマホ売り上げ(http://yaraon-blog.com/archives/125668)
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
