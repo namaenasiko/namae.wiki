@@ -2,8 +2,6 @@
 ## 活動報告
 - 今回は簡易的なすごろくゲームを作ってみることにした
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
-
-- []()
 ## ニュース
 - 人気バトルロワイアル[PUBG MOBILE](https://www.gamespark.jp/article/2018/05/16/80794.html)が５月１６日に日本配信開始。荒野行動疲れさまでした
 - [2018年アプリ売上]荒野行動
@@ -11,9 +9,8 @@
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
 - [甘茶工房](http://amachamusic.chagasi.com/)
-
 ## 次回へ
--今作ってるゲームを引き続きできれば完成まで
+-今作ってるゲームを引き続きをやる。できれば完成まで
 ------
 # 5月9日
 ## 活動報告
