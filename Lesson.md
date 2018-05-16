@@ -8,7 +8,7 @@
 - []()
 ## ニュース
 - 
-## 素材を使っている
+## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
 - [甘茶工房](http://amachamusic.chagasi.com/)
