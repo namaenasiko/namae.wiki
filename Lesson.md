@@ -2,9 +2,7 @@
 ## 活動報告
 - 今回は簡易的なすごろくゲームを作ってみることにした
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
-- [ます](http://sozaizchi.com/sozai/icon/botan/02.html)
-- [はいけい](http://free-illustrations.gatag.net/2014/01/12/190000.html)
-- おじいちゃんとあかちゃん[いらすとや](https://www.irasutoya.com/)
+
 - []()
 ## ニュース
 - 人気バトルロワイアル[PUBG MOBILE](https://www.gamespark.jp/article/2018/05/16/80794.html)が５月１６日に日本配信開始。荒野行動疲れさまでした
