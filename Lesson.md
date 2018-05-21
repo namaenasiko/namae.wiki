@@ -1,3 +1,17 @@
+# 5月23日
+## 活動報告
+- WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
+- すごろくを完成させてみた
+
+## ニュース
+- 人気バトルロワイアルどうなったか...
+## 素材サイト
+- [魔王魂](https://maoudamashii.jokersounds.com/)
+- [いらすとや](https://www.irasutoya.com/)
+- [甘茶工房](http://amachamusic.chagasi.com/)
+## 次回へ
+- 何を作るか探りつつ...
+------
 # 5月16日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
