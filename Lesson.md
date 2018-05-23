@@ -4,13 +4,14 @@
 - すごろくを完成させてみた
 
 ## ニュース
-- 人気バトルロワイアルどうなったか...
+- [人気バトルロワイアルどうなったか...](http://appgraphy.me/ranking/?genre=6014)
+- [AIが作ったゲームを遊ぶ日がくる？！](https://www.gamebusiness.jp/article/2018/05/21/14538.html)
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
 - [甘茶工房](http://amachamusic.chagasi.com/)
 ## 次回へ
-- 何を作るか探りつつ...
+- 週末できなかった[これ](http://tsubakit1.hateblo.jp/entry/2017/06/12/235144)と[これ](http://tsubakit1.hateblo.jp/entry/2018/05/17/224039)
 ------
 # 5月16日
 ## 活動報告
