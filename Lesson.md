@@ -1,6 +1,20 @@
 # 5月23日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
+- 1週間ゲームジャムの簡単な用意(プロジェクト作ってScene移動とか)
+
+## ニュース
+- もうすぐそこに！[1週間ゲームジャム](https://unityroom.com/unity1weeks)開催期間06/04(月) 00:00 〜 06/10(日) 20:00
+## 素材サイト
+- [魔王魂](https://maoudamashii.jokersounds.com/)
+- [いらすとや](https://www.irasutoya.com/)
+- [甘茶工房](http://amachamusic.chagasi.com/)
+## 次回へ
+- 
+------
+# 5月23日
+## 活動報告
+- WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 - すごろくを完成させてみた
 
 ## ニュース
