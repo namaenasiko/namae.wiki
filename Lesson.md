@@ -25,7 +25,7 @@
 - [いらすとや](https://www.irasutoya.com/)
 - [甘茶工房](http://amachamusic.chagasi.com/)
 ## 次回へ
-- 週末できなかった[これ](http://tsubakit1.hateblo.jp/entry/2017/06/12/235144)と[これ](http://tsubakit1.hateblo.jp/entry/2018/05/17/224039)を見て出来たら実装したいと思う
+- 週末できなかった[これ](http://tsubakit1.hateblo.jp/entry/2017/06/12/235144)と[これ](http://tsubakit1.hateblo.jp/entry/2018/05/17/224039)を見ていこうかなと、
 ------
 # 5月16日
 ## 活動報告
