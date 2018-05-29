@@ -3,7 +3,7 @@
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 - 先週言っていたこと(Timeline)周りのことがうまく理解できなかった...  
 ずっとそれをやっていても時間がたつだけなのででいったん捨てて他に優先する事があるからそれに取り掛かろうと思う  
-それがこの2つテラシュールブログ[1](http://tsubakit1.hateblo.jp/entry/2017/06/12/235144),[2](http://tsubakit1.hateblo.jp/entry/2018/05/17/224039)
+それがこの2つ、テラシュールブログ[1](http://tsubakit1.hateblo.jp/entry/2017/06/12/235144),[2](http://tsubakit1.hateblo.jp/entry/2018/05/17/224039)
 - 1週間ゲームジャムの簡単な用意(プロジェクト作ってScene移動とか)
 - 卒作プログラマ3人なんですが2人で分担してSceneを分担して作業、今担当しているのはTitlSceneとキャラが動くGameScene
 
