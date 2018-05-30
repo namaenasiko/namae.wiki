@@ -1,6 +1,20 @@
 # 5月30日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
+-
+
+## ニュース
+- 
+## 素材サイト
+- [魔王魂](https://maoudamashii.jokersounds.com/)
+- [いらすとや](https://www.irasutoya.com/)
+- [甘茶工房](http://amachamusic.chagasi.com/)
+## 次回へ
+- 
+------
+# 5月30日
+## 活動報告
+- WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 - 先週言っていたこと(Timeline)周りのことがうまく理解できなかった...  
 他に優先する事があるからそれに取り掛かろうと思う  
 それがこの2つ、テラシュールブログ[1](http://tsubakit1.hateblo.jp/entry/2017/06/12/235144),[2](http://tsubakit1.hateblo.jp/entry/2018/05/17/224039)
