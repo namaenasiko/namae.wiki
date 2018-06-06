@@ -11,7 +11,7 @@
 - [いらすとや](https://www.irasutoya.com/)
 - [甘茶工房](http://amachamusic.chagasi.com/)
 ## 次回へ
-- 
+- 1週間ゲームジャムの続きをやる
 ------
 # 5月30日
 ## 活動報告
