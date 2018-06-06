@@ -5,7 +5,7 @@
 - 1週間ゲームジャムお題「ぎりぎり」どういったゲーム
 
 ## ニュース
-- 今だけ無料面白いバトロワ[otally Accurate Battlegrounds](https://headlines.yahoo.co.jp/hl?a=20180606-00000006-gamespav-game)
+- 今だけ無料面白いバトロワ[otally Accurate Battlegrounds](https://www.gamespark.jp/article/2018/06/06/81304.html)
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
