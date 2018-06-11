@@ -9,6 +9,8 @@
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
 - [甘茶工房](http://amachamusic.chagasi.com/)
+- [煉獄庭園](http://www.rengoku-teien.com/)
+- [甘茶の音楽工房](http://amachamusic.chagasi.com/)
 ## 次回へ
 - 卒業制作とか続きをやろうかな。
 ------
