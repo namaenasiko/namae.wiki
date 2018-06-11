@@ -1,4 +1,18 @@
-# 5月30日
+# 6月11日
+## 活動報告
+- WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
+- 1週間ゲームジャお疲れ様でした[がけっぷち！](https://unityroom.com/games/girigirigake)
+
+## ニュース
+- 
+## 素材サイト
+- [魔王魂](https://maoudamashii.jokersounds.com/)
+- [いらすとや](https://www.irasutoya.com/)
+- [甘茶工房](http://amachamusic.chagasi.com/)
+## 次回へ
+- 卒業制作とか続きをやろうかな。
+------
+# 6月4日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 - 卒業制作でのマップ移動実装
