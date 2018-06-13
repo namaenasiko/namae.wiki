@@ -1,7 +1,7 @@
 # 6月11日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
-- 1週間ゲームジャお疲れ様でした[がけっぷち！](https://unityroom.com/games/girigirigake)
+- 1週間ゲームジャお疲れ様でした。[がけっぷち！](https://unityroom.com/games/girigirigake)
 
 ## ニュース
 - 
