@@ -4,7 +4,8 @@
 - 1週間ゲームジャお疲れ様でした。[がけっぷち！](https://unityroom.com/games/girigirigake)
 
 ## ニュース
-- 
+- [E3](http://www.chunichi.co.jp/s/article/2018061301001083.html)
+
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
