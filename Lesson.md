@@ -1,4 +1,5 @@
-# 6月11日
+
+# 6月18日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 - 1週間ゲームジャお疲れ様でした。[がけっぷち！](https://unityroom.com/games/girigirigake)
@@ -14,6 +15,23 @@
 - [効果音ラボ](https://soundeffect-lab.info/)
 ## 次回へ
 - 卒業制作とか続きをやろうかな。
+------
+# 6月11日
+## 活動報告
+- WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
+- 
+
+## ニュース
+-
+
+## 素材サイト
+- [魔王魂](https://maoudamashii.jokersounds.com/)
+- [いらすとや](https://www.irasutoya.com/)
+- [煉獄庭園](http://www.rengoku-teien.com/)
+- [甘茶の音楽工房](http://amachamusic.chagasi.com/)
+- [効果音ラボ](https://soundeffect-lab.info/)
+## 次回へ
+- 
 ------
 # 6月4日
 ## 活動報告
