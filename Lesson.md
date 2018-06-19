@@ -15,7 +15,7 @@
 - [甘茶の音楽工房](http://amachamusic.chagasi.com/)
 - [効果音ラボ](https://soundeffect-lab.info/)
 ## 次回へ
--
+- 今回作ったゲームをブログにまとめたり卒業政策やったり...
 ------
 # 6月11日
 ## 活動報告
