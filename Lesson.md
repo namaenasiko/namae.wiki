@@ -2,10 +2,11 @@
 # 6月18日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
+- 強制スクロールジャンプげー作ってみた[SkyRun](https://unityroom.com/games/skyrun)
 
 
 ## ニュース
--
+-リリースから2年ついに[あれ]がポケモンGOで実装(https://www.gizmodo.jp/2018/06/pokemon-go-trade.html)
 
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
