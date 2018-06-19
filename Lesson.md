@@ -6,7 +6,7 @@
 
 
 ## ニュース
--リリースから2年ついに[あれ]がポケモンGOで実装(https://www.gizmodo.jp/2018/06/pokemon-go-trade.html)
+- リリースから2年ついに[あれ]がポケモンGOで実装(https://www.gizmodo.jp/2018/06/pokemon-go-trade.html)
 
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
