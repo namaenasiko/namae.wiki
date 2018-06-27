@@ -1,7 +1,7 @@
 # 6月27日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
-- 先週発表したSky Runをブログにページを作りまとめました。「ブログ強化」
+- 先週発表したSky Runをぶろぐまにページを作りまとめました。「ぶろぐま強化」
 
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
