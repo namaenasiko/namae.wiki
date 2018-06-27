@@ -3,9 +3,6 @@
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 - ブログでSky Runのページを作りまとめました。
 
-## ニュース
-- 
-
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
