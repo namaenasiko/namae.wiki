@@ -1,7 +1,7 @@
 # 7月4日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
-- 編集中のページをまとめました「ぶろぐま強化」
+- 編集中のページをすべてまとめました「ぶろぐま強化」
 
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
