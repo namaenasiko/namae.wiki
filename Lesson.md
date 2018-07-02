@@ -10,7 +10,7 @@
 - [甘茶の音楽工房](http://amachamusic.chagasi.com/)
 - [効果音ラボ](https://soundeffect-lab.info/)
 ## 次回へ
-- 卒業制作進める。
+- 卒業制作
 ------
 # 6月27日
 ## 活動報告
