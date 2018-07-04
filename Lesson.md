@@ -3,6 +3,8 @@
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 - 編集中のページをすべてまとめました「ぶろぐま強化」
 
+## ニュース
+-　[ポケモンGO世界イベント横須賀](https://headlines.yahoo.co.jp/hl?a=20180704-00000051-impress-game)
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
