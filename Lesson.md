@@ -1,3 +1,18 @@
+# 7月11日
+## 活動報告
+- WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
+- 卒業制作会話移動
+
+## ニュース
+- [ソフバン鯖落ち、、](https://pokemongo-get.com/pokego01866/)
+## 素材サイト
+- [魔王魂](https://maoudamashii.jokersounds.com/)
+- [いらすとや](https://www.irasutoya.com/)
+- [煉獄庭園](http://www.rengoku-teien.com/)
+- [甘茶の音楽工房](http://amachamusic.chagasi.com/)
+- [効果音ラボ](https://soundeffect-lab.info/)
+## 次回へ
+- 卒業制作続き
 # 7月4日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
