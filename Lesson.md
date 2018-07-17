@@ -11,7 +11,8 @@
 - [煉獄庭園](http://www.rengoku-teien.com/)
 - [甘茶の音楽工房](http://amachamusic.chagasi.com/)
 - [効果音ラボ](https://soundeffect-lab.info/)
-## 次回へ
+## 次夏休み目標
+- 去年合宿免許で行けなかった足立と隅田川の花火大会に行くこと、
 - 卒業制作続き
 # 7月11日
 ## 活動報告
