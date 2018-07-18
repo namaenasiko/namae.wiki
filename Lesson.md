@@ -1,10 +1,9 @@
 # 7月18日
-## 活動報告
-- WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
-- 
-
-## ニュース
-- 
+## 前期の成果物
+- WIXでブログを開設したこと[ぶろぐま](https://c19980808.wixsite.com/blogma)
+## 就職活動まとめ
+- 3月に説明会を受けたABS様に内定をいただいてそこに行くことに決めました。
+- 内定までの流れ   説明会➡エントリフォーム登録➡1次面接➡2次面接➡内定　　約3ヶ月
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
