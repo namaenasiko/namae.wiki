@@ -10,12 +10,6 @@
 - 内定までの流れ　　説明会➡エントリフォーム登録➡1次面接➡2次面接➡内定　　約3ヶ月
 ## 今後の予定
 - 文化祭までに卒業製作を何とかって感じ。
-## 素材サイト
-- [魔王魂](https://maoudamashii.jokersounds.com/)
-- [いらすとや](https://www.irasutoya.com/)
-- [煉獄庭園](http://www.rengoku-teien.com/)
-- [甘茶の音楽工房](http://amachamusic.chagasi.com/)
-- [効果音ラボ](https://soundeffect-lab.info/)
 ## 夏休み目標
 - 学校的なやつ➡チームで卒業制作合宿をやる予定(日程は未定)
 - 自分的なやつ➡去年合宿免許で行けなかった足立と隅田川の花火大会に行くこと、
