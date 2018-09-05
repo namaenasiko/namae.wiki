@@ -2,7 +2,7 @@
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 - 卒業制作でのプレイヤー会話を作った。
-- ↑↑参考にさせてもらったサイト[RPGゲームのメッセージ作り方](https://gametukurikata.com/program/rpgmessage)
+- ↑↑参考にさせてもらったブログ[RPGゲームのメッセージ作り方](https://gametukurikata.com/program/rpgmessage)
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
