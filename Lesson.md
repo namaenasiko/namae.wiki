@@ -3,7 +3,7 @@
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
 - 卒業制作でのプレイヤー会話を導入
 ## ニュースと活動報告
-- 
+- [TOKYOGAMESHOWが9月20日~23日に開催](https://expo.nikkeibp.co.jp/tgs/2018/)
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
 - [いらすとや](https://www.irasutoya.com/)
