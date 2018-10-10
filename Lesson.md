@@ -1,3 +1,17 @@
+# 10月10日
+## 活動報告
+- WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
+- 10月3日にみなとみらいで内定式をしてきました。
+## ニュースと活動報告
+- 今日から[モンストとマクドナルドがコラボ](http://www.appbank.net/2018/10/08/iphone-application/1636936.php)
+## 素材サイト
+- [魔王魂](https://maoudamashii.jokersounds.com/)
+- [いらすとや](https://www.irasutoya.com/)
+- [煉獄庭園](http://www.rengoku-teien.com/)
+- [甘茶の音楽工房](http://amachamusic.chagasi.com/)
+- [効果音ラボ](https://soundeffect-lab.info/)
+## 次回へ
+- 卒業制作続き・・・
 # 9月12日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
