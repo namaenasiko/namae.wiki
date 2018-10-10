@@ -11,7 +11,7 @@
 - [甘茶の音楽工房](http://amachamusic.chagasi.com/)
 - [効果音ラボ](https://soundeffect-lab.info/)
 ## 次回へ
-- 卒業制作続き・・・
+- 卒業制作続き
 # 9月12日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
