@@ -1,3 +1,15 @@
+# 11月14日
+## 活動報告
+- WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
+- 会社の課題あとすこし期限１１月１６
+## 素材サイト
+- [魔王魂](https://maoudamashii.jokersounds.com/)
+- [いらすとや](https://www.irasutoya.com/)
+- [煉獄庭園](http://www.rengoku-teien.com/)
+- [甘茶の音楽工房](http://amachamusic.chagasi.com/)
+- [効果音ラボ](https://soundeffect-lab.info/)
+## 次回へ
+- 課題終わらせる・
 # 10月24日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
