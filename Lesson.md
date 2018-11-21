@@ -36,8 +36,6 @@
 - [効果音ラボ](https://soundeffect-lab.info/)
 ## 次回へ
 - テストプレイ
-## 次回へ
-- テストプレイ
 # 10月31日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
