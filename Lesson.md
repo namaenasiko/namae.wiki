@@ -1,7 +1,6 @@
 # 11月28日
 ## 活動報告
 - WIXでブログを開設してみた[ぶろぐま](https://c19980808.wixsite.com/blogma)
-- 会社の課題いおわた
 - テクテクテクテクという位置情報アプリがでる
 ## 素材サイト
 - [魔王魂](https://maoudamashii.jokersounds.com/)
